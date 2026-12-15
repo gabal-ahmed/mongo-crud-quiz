@@ -1,0 +1,20 @@
+{
+  "name": "mongo-crud-quiz",
+  "version": "1.0.0",
+  "description": "Node.js + Mongoose quiz: MongoDB connection and CRUD operations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "mongodb",
+    "mongoose",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^8.9.5"
+  }
+}
